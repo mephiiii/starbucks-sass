@@ -1,0 +1,136 @@
+/*banner 1 site calc(100% * (6 / 12))*/
+.baner1{
+    width: 80%;
+    display: flex;
+    margin: 3% auto;
+    gap: 30px;
+}
+.b1{
+    width: calc(100% * (6 / 12));
+    background-color: #006241;
+    height: auto;
+}
+.b1img img{
+    width:100% ;
+    height: 370px;
+}
+.b1 .text{
+    padding: 15px  50px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 3%;
+}
+.text span{
+    font-size: 24px;
+    font-weight: 600;
+}
+.text p{
+    font-size: 18px;
+    margin: 35px 0;
+    line-height: 1.75;
+}
+.text a{
+    color: #fff;
+    padding: 7px 16px;
+    border: 1px solid #fff;
+    border-radius: 25px;
+    font-weight: 600;
+}
+.text a:hover{
+    background-color: #004e34;
+}
+
+/*baner 2 site*/
+.baner2{
+    width: 80%;
+    display: flex;
+    margin: 3% auto;
+}
+.b2{
+    width: calc(100% * (6 / 12));
+}
+.b2img img{
+    width:100% ;
+    height: 600px;
+}
+.b2 .text{
+    padding:120px 80px;
+    color: #fff;
+    text-align: center;
+    background-color: #32462f;
+    height: 600px;
+}
+.b2 span{
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    max-width: calc(1em * (calc(600 / 13)));
+}
+.b2 p{
+    font-size: 24px;
+    margin: 35px 0;
+    line-height: 1.75;
+}
+.b2 .text a:hover{
+    background-color: #283826;
+}
+/*baner 3 site*/
+.b3 .text{
+    height: 400px;
+    background-color: #f7f0e4;
+    color: #006242;
+    padding: 100px 140px;
+}
+.b3 .text span{
+    font-size: 24px;
+    letter-spacing: normal;
+}
+.b3 .text p{
+    font-size: 19px;
+}
+.b3 .text a{
+    color: #006242;
+    border: 1px solid #006242;
+}
+.b3img img{
+    width:100% ;
+    height: 400px;
+}
+.b3 .text a:hover{
+    background-color: #00624126;
+}
+/*baner 4 site*/
+
+.b4 .text a:hover{
+    background-color: #283826;
+}
+/*baner 5 site*/
+.b5 .text{
+    background-color: #006241;
+}
+.b1 a, .b2 a, .b3 a, .b4 a, .b5 a{
+    transition: 0.5s;
+}
+
+/*part text site*/
+
+.part{
+    font-size: 14px;
+    line-height: 1.8;
+    font-family: SoDoSans,Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+.part .p1, .part .p2, .part .p3{
+    margin: 6% auto;
+    text-align: center;
+}
+.part .p2{
+    width: 38%;
+    margin-bottom: 2%;
+}
+.p2 a{
+    text-decoration: underline;
+}
+.part .p3{
+    width: 36%;
+    margin-bottom: 2%;
+}

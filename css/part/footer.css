@@ -1,0 +1,113 @@
+/*footer site part 1*/
+footer{
+    font-size: 14px;
+    letter-spacing: 1.2px;
+    font-family: SoDoSans,Helvetica Neue,Helvetica,Arial,sans-serif;
+    box-shadow: 0 0 5px grey;
+}
+.sec1{
+    display: flex;
+    gap: 40px;
+    margin-left: 8%;
+}
+.l1, .l2, .l3, .l4 ,.l5{
+    margin: 24px 0;
+    width: 240px;
+}
+.l1 h2, .l2 h2, .l3 h2, .l4 h2,.l5 h2{
+    margin-bottom: 35px;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.sec1 a{
+    color: #00000094;
+}
+.sec1 a:hover{
+    color: #000000;
+}
+
+.l1 li, .l2 li, .l3 li, .l4 li,.l5 li{
+    font-size: 16px;
+    margin: 25px 0;
+}
+.hrr{
+    display: flex;
+    justify-content: center;
+}
+hr{
+    color: rgba(128, 128, 128, 0.342);
+    width: 85%;
+}
+/*footer site part 2*/
+.sec2 .app ul{
+    display: flex;
+    gap: 15px;
+    margin: 24px 0;
+    margin-left: 8%;
+    
+}
+.sec2 .app ul{
+    width: 44px;
+    height: 44px;
+    transition: 1s;
+}
+
+.app ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.app ul li {
+    position: relative;
+    width: 48px;
+    height: 48px;
+}
+
+.app ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    position: relative;
+    z-index: 2;
+}
+
+.app ul li::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 48px;
+    height: 48px;
+    background: #e0e0e0;
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.app ul li:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.sec2 .mfoter{
+    margin: 16px 0;
+    margin-left: 8%;
+}
+.sec2 .mfoter ul li{
+    margin: 25px 0;
+    font-size: 16px;
+}
+.sec2 .mfoter ul a:hover{
+    text-decoration: underline;
+}
+
+.sec2 .pfoter{
+    margin-left: 8%;
+    color: #00000094;
+    font-size: 14px;
+    padding: 16px 0 30px;
+}

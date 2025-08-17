@@ -1,0 +1,167 @@
+@import "setting";
+@import "media";
+@include media(1200px);
+@include media(992px);
+@include media(768px);
+@include media(540px);
+@include media(539px);
+
+a {
+  color: black;
+}
+main {
+  font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+
+  /*header section*/
+  .Header_menu {
+    box-shadow: 0 0 5px grey;
+    width: 100%;
+    font-size: 18px;
+    font-weight: 700;
+    nav {
+      height: 99px;
+      display: flex;
+      align-items: center;
+      padding: 35px;
+      margin: 2px auto;
+      .menu a {
+        &:hover {
+          color: #006241;
+        }
+      }
+      .megamenu {
+        &:hover .line:nth-of-type(1) {
+          transform: rotate(45deg);
+          top: 1px;
+        }
+        &:hover .line:nth-of-type(2) {
+          opacity: 0;
+        }
+        &:hover .line:nth-of-type(3) {
+          transform: rotate(-45deg);
+          top: 1px;
+        }
+      }
+      .icon {
+        .loc {
+          &:hover a {
+            color: #00754a;
+          }
+        }
+      }
+    }
+  }
+}
+.logo,
+.megamenu img {
+  width: 51px;
+  height: 51px;
+}
+.user {
+  padding: 7px 16px;
+  margin-right: 16px;
+  border: 1px solid black;
+  border-radius: 25px;
+  &:hover {
+    background-color: #e5e5e5;
+  }
+}
+.log {
+  padding: 7px 16px;
+  background-color: black;
+  border-radius: 25px;
+  a {
+    color: white;
+  }
+  &:hover {
+    background-color: #4c4c4c;
+  }
+}
+
+/*baner1 section*/
+.text {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3%;
+  span {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  p {
+    font-size: 18px;
+    margin: 35px 0;
+    line-height: 1.75;
+  }
+  a {
+    color: #fff;
+    padding: 7px 16px;
+    border: 1px solid #fff;
+    border-radius: 25px;
+    font-weight: 600;
+    &:hover {
+      background-color: #004e34;
+    }
+  }
+}
+/*footer site part 2*/
+.sec2 {
+  .app ul {
+    display: flex;
+    gap: 15px;
+    margin: 24px 0;
+    margin-left: 8%;
+    width: 44px;
+    height: 44px;
+    transition: 1s;
+    li {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        position: relative;
+        z-index: 2;
+      }
+      &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 48px;
+        height: 48px;
+        background: #e0e0e0;
+        border-radius: 50%;
+        transform: translate(-50%, -50%) scale(0);
+        transition: transform 0.3s ease;
+        z-index: 1;
+      }
+      &:hover::before {
+        transform: translate(-50%, -50%) scale(1);
+      }
+    }
+  }
+  .mfoter {
+    margin: 16px 0;
+    margin-left: 8%;
+    ul li {
+      margin: 25px 0;
+      font-size: 16px;
+      a {
+        &:hover {
+          // nazaninkhodaverdi/mephiiii
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+  .pfoter {
+    color: #00000094;
+    font-size: 14px;
+    padding: 16px 0 30px;
+    margin-left: 8%;
+  }
+}

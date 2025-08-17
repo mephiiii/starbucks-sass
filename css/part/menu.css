@@ -1,0 +1,67 @@
+/*hearder site */
+.Header_menu{
+    box-shadow: 0 0 5px grey;
+    width: 100%;
+}
+nav{
+    height: 99px;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width: 51px;
+    height: 51px;
+    margin-left: 45px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-left: 3%;
+    width: 59%;
+    font-size: 15px;
+    font-family: SoDoSans,Helvetica Neue,Helvetica,Arial,sans-serif;
+    font-weight: 700;
+}
+.menu ul {
+    display: flex;
+    gap: 20px;
+    text-transform: uppercase;
+}
+
+.icon {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.icon a i{
+    font-size: 22px;
+    margin-right: 8px;
+}
+.loc{
+    margin-right: 30px;
+}
+.user{
+    padding: 7px 16px;
+    margin-right: 16px;
+    border: 1px solid black;
+    border-radius: 25px;
+}
+.log{
+    padding: 7px 16px;
+    background-color: black;
+    border-radius: 25px;
+}
+.log a{
+    color: white;
+}
+.user:hover{
+    background-color: #e5e5e5;
+}
+.log:hover{
+    background-color: #4c4c4c;
+}
+.menu a:hover , .icon .loc a:hover{
+    color: #006241;
+}
